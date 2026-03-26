@@ -1,0 +1,6 @@
+flask
+flask-socketio
+flask-cors
+pytest
+pytest-flask
+python-dotenv
